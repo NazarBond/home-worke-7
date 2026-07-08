@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+button {
+    margin-top: 10px;
+    cursor: pointer;
+    padding: 8px 16px;
+}

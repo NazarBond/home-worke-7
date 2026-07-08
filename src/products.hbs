@@ -1,0 +1,13 @@
+{{#each this}}
+<li class="card">
+    <h2>{{name}}</h2>
+
+    <p><strong>Price:</strong> ${{price}}</p>
+
+    <p>{{description}}</p>
+
+    <button class="delete-btn" data-id="{{id}}">
+        Delete
+    </button>
+</li>
+{{/each}}
